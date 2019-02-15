@@ -1,1 +1,1 @@
-Documentation for release 1 will be placed here as soon as it is released!
+Released 2/15/19 by QPU Misaligned
