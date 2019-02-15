@@ -1,1 +1,3 @@
-Created by QPU Misaligned on 2/14/19
+Code:
+
+https://github.com/QPU-Misaligned/Basic-Neural-Network
