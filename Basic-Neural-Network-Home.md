@@ -4,3 +4,10 @@ Documentation for each release can be viewed on the right hand side by clicking 
 
 ### Releases
 
+Release 1: https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/Release-1
+
+### History
+
+https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/History
+
+
