@@ -1,4 +1,7 @@
-### 2/14/19:
+### 2/14/19
 - https://github.com/QPU-Misaligned/Basic-Neural-Network is created.
 - https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/Basic-Neural-Network-Home is created.
 - https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/History is created.
+### 2/15/19
+- https://github.com/QPU-Misaligned/Basic-Neural-Network/blob/master/basicNeuralNetworkR1.ipynb is created.
+- https://github.com/QPU-Misaligned/Basic-Neural-Network/blob/master/basicNeuralNetworkR1.py is created.
