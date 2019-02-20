@@ -158,6 +158,8 @@ For details of how the weight array is created, please look at the code in the _
 ## nodeOutput()
 ### Parameters
 
+```nodeOutput(inputValues, inputWeights)```
+
 This method passes 2 parameters: an array containing the weights of connections coming into the node from the previous layer, and an array containing the node outputs from the previous layer.
 
 ### Returns
@@ -171,9 +173,31 @@ nn = basicNeuralNet([2, 3, 1], 0.1)
 print(nn.nodeOutput([0.15, 0.61, 0.74], [0.15, 0.61, 0.74]))
 ```
 
-This prints:
+This prints:<br/>
 ```0.7195438328843728```
 
+## networkOutput()
+### Parameters
+
+```networkOutput(inputValues)```
+
+This method passes 1 parameter: an array containing the values to be input into the input layer.
+
+### Returns
+
+This method returns an array containing the output values of the nodes in the output layer for a given array of inputs.
+
+### Example
+
+```
+nn = basicNeuralNet([2, 3, 2], 0.1)
+print(nn.networkOutput([1,1]))
+```
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+```[0.7101099400714266, 0.747699419970463]```
+
+For details of how the weight array is created, please look at the code in the __init__ method.
 
 More coming later...
 
