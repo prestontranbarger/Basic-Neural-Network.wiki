@@ -155,6 +155,26 @@ This could print (output varies based off of the values stored in the object's w
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
+## nodeOutput()
+### Parameters
+
+This method passes 2 parameters: an array containing the weights of connections coming into the node from the previous layer, and an array containing the node outputs from the previous layer.
+
+### Returns
+
+This method returns the node output given the weights of the connections from the previous to the given node and the output values of the nodes in the previous layer given a sigmoid activation function.
+
+### Example
+
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.nodeOutput([0.15, 0.61, 0.74], [0.15, 0.61, 0.74]))
+```
+
+This prints:
+```0.7195438328843728```
+
+
 More coming later...
 
 Released 2/15/19 by QPU Misaligned
