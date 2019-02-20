@@ -199,6 +199,30 @@ This could print (output varies based off of the values stored in the object's w
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
+## cost()
+### Parameters
+
+```cost(dataSet)```
+
+This method passes 1 parameter: an array containing all of the data for the expected outputs of the network given certain inputs, the format for this dataSet will be shown in the example section of this method's documentation.
+
+### Returns
+
+This method returns the cost for the current neural network given an input dataSet.
+
+### Examples
+
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+trainingData = [[[0, 0], [0]], [[0, 1], [1]], [[1, 0], [1]], [[1, 1], [0]]]
+print(nn.cost(trainingData))
+```
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+```1.1919172429014118```
+
+For details of how the weight array is created, please look at the code in the __init__ method.
+
 More coming later...
 
 Released 2/15/19 by QPU Misaligned
