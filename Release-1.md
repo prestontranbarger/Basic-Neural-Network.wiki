@@ -126,6 +126,35 @@ This could print (output varies based off of the values stored in the object's w
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
+## setWeight()
+### Parameters
+
+```setWeight(location, value)```
+
+This method passes 2 parameters: an array for the location of the weight in the object's weight array that you would like to change, and a number for the value you would like to change that weight to.
+
+### Return
+
+This method returns an array of sub arrays for the location in the same way as ```getWeight()``` but with the new modified value. The first index in the output array is the new value of that object's weight array.
+
+### Example
+
+```
+nn = basicNeuralNet([1, 2, 1], 0.1)
+print(nn.getWeights())
+print(nn.setWeight([0, 0, 0], 1))
+print(nn.getWeights())
+```
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+```
+[[[0.46745166694341644], [0.6013006799015506]], [[0.22937081238412904, 0.7712979142797524]]]
+[[[[1], [0.6013006799015506]], [[0.22937081238412904, 0.7712979142797524]]], [[1], [0.6013006799015506]], [1], 1]
+[[[1], [0.6013006799015506]], [[0.22937081238412904, 0.7712979142797524]]]
+```
+
+For details of how the weight array is created, please look at the code in the __init__ method.
+
 More coming later...
 
 Released 2/15/19 by QPU Misaligned
