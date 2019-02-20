@@ -8,7 +8,7 @@ The constructor passes 2 parameters: an array containing the amount of nodes in 
 
 ### Example
 
-nn = basicNeuralNet([2, 3, 1], 0.1)
+```nn = basicNeuralNet([2, 3, 1], 0.1)```
 
 This creates a object, called nn, of basicNeuralNet with 2 nodes in its input layer, 3 nodes in its 1st intermediate layer and 1 node in its output layer, and it sets the learning rate to be 0.1.
 
@@ -72,7 +72,7 @@ This prints:<br/>
 0.1<br/>
 0.01
 
-##getWeights()
+## getWeights()
 ### Parameters
 
 getWeights()
