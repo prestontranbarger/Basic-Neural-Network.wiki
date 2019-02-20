@@ -48,4 +48,6 @@ nn.getLearningRate()
 
 This returns: 0.1
 
+More coming later...
+
 Released 2/15/19 by QPU Misaligned
