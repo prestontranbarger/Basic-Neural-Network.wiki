@@ -2,7 +2,7 @@
 ## Constructor
 ### Parameters
 
-basicNeuralNet(nodes, learningRate)
+```basicNeuralNet(nodes, learningRate)```
 
 The constructor passes 2 parameters: an array containing the amount of nodes in each layer, and a number that dictates the learning rate in stochastic gradient decent.
 
@@ -15,7 +15,7 @@ This creates a object, called nn, of basicNeuralNet with 2 nodes in its input la
 ## getNodes()
 ### Parameters
 
-getNodes()
+```getNodes()```
 
 There are no parameters for this method.
 
@@ -25,16 +25,16 @@ This method returns the object’s stored value for the array nodes, an array wh
 
 ### Example
 
-nn = basicNeuralNet([2, 3, 1], 0.1)<br/>
-print(nn.getNodes())
+```nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.getNodes())```
 
 This prints:<br/>
-[2, 3, 1]
+```[2, 3, 1]```
 
 ## getLearningRate()
 ### Parameters
 
-getLearningRate()
+```getLearningRate()```
 
 There are no parameters for this method.
 
@@ -44,16 +44,16 @@ This method returns the objects stored value for the learning rate, a number whi
 
 ### Example
 
-nn = basicNeuralNet([2, 3, 1], 0.1)<br/>
-print(nn.getLearningRate())
+```nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.getLearningRate())```
 
 This prints:<br/>
-0.1
+```0.1```
 
 ## setLearningRate()
 ### Parameters
 
-setLearningRate(learningRate)
+```setLearningRate(learningRate)```
 
 This method passes 1 parameter: a number that dictates the learning rate in stochastic gradient decent.
 
@@ -63,19 +63,19 @@ This method returns None.
 
 ### Example
 
-nn = basicNeuralNet([2, 3, 1], 0.1)<br/>
-print(nn.getLearningRate())<br/>
-nn.setLearningRate(0.01)<br/>
+```nn = basicNeuralNet([2, 3, 1], 0.1)
 print(nn.getLearningRate())
+nn.setLearningRate(0.01)
+print(nn.getLearningRate())```
 
 This prints:<br/>
-0.1<br/>
-0.01
+```0.1
+0.01```
 
 ## getWeights()
 ### Parameters
 
-getWeights()
+```getWeights()```
 
 There are no parameters for this method.
 
@@ -85,11 +85,11 @@ This method returns the object's stored value for weights, an array containing t
 
 ### Example
 
-nn = basicNeuralNet([1, 2, 1], 0.1)<br/>
-print(nn.getWeights())
+```nn = basicNeuralNet([1, 2, 1], 0.1)
+print(nn.getWeights())```
 
 This could print (output varies based off of the values stored in the object's weight array):<br/>
-[[[0.835734567971406], [0.21740565479821994]], [[0.6464352637609099, 0.10556332348227149]]]
+```[[[0.835734567971406], [0.21740565479821994]], [[0.6464352637609099, 0.10556332348227149]]]```
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
