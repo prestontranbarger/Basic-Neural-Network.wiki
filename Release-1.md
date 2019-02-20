@@ -59,7 +59,7 @@ This method passes 1 parameter: a number that dictates the learning rate in stoc
 
 ### Return
 
-This method does not returns None.
+This method returns None.
 
 ### Example
 
@@ -71,6 +71,27 @@ print(nn.getLearningRate())
 This prints:<br/>
 0.1<br/>
 0.01
+
+##getWeights()
+### Parameters
+
+getWeights()
+
+There are no parameters for this method.
+
+### Return
+
+This method returns the object's stored value for weights, an array containing the weight of each connection between nodes.
+
+### Example
+
+nn = basicNeuralNet([1, 2, 1], 0.1)<br/>
+print(nn.getWeights())
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+[[[0.835734567971406], [0.21740565479821994]], [[0.6464352637609099, 0.10556332348227149]]]
+
+For details of how the weight array is created, please look at the code in the __init__ method.
 
 More coming later...
 
