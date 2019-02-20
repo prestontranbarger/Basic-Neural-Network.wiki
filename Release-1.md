@@ -25,8 +25,10 @@ This method returns the object’s stored value for the array nodes, an array wh
 
 ### Example
 
-```nn = basicNeuralNet([2, 3, 1], 0.1)
-print(nn.getNodes())```
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.getNodes())
+```
 
 This prints:<br/>
 ```[2, 3, 1]```
@@ -44,8 +46,10 @@ This method returns the objects stored value for the learning rate, a number whi
 
 ### Example
 
-```nn = basicNeuralNet([2, 3, 1], 0.1)
-print(nn.getLearningRate())```
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.getLearningRate())
+```
 
 This prints:<br/>
 ```0.1```
@@ -63,14 +67,18 @@ This method returns None.
 
 ### Example
 
-```nn = basicNeuralNet([2, 3, 1], 0.1)
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
 print(nn.getLearningRate())
 nn.setLearningRate(0.01)
-print(nn.getLearningRate())```
+print(nn.getLearningRate())
+```
 
 This prints:<br/>
-```0.1
-0.01```
+```
+0.1
+0.01
+```
 
 ## getWeights()
 ### Parameters
@@ -85,8 +93,10 @@ This method returns the object's stored value for weights, an array containing t
 
 ### Example
 
-```nn = basicNeuralNet([1, 2, 1], 0.1)
-print(nn.getWeights())```
+```
+nn = basicNeuralNet([1, 2, 1], 0.1)
+print(nn.getWeights())
+```
 
 This could print (output varies based off of the values stored in the object's weight array):<br/>
 ```[[[0.835734567971406], [0.21740565479821994]], [[0.6464352637609099, 0.10556332348227149]]]```
