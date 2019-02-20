@@ -23,6 +23,7 @@ This method returns the object’s stored value for the array nodes, an array wh
 ### Example
 
 nn = basicNeuralNet([2, 3, 1], 0.1)
+
 nn.getNodes()
 
 This returns: [2, 3, 1]
