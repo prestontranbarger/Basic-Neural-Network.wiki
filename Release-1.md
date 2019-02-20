@@ -117,12 +117,12 @@ This method returns an array of sub arrays leading up to the final desired weigh
 ### Example
 
 ```
-nn = basicNeuralNet([2, 3, 1], 0.1)
+nn = basicNeuralNet([1, 2, 1], 0.1)
 print(nn.getWeight([0, 0, 0])
 ```
 
 This could print (output varies based off of the values stored in the object's weight array):<br/>
-```[[[[0.39182475418877083], [0.8211178915872707]], [[0.7272480274500366, 0.6252707144066922]]], [[0.39182475418877083], [0.8211178915872707]], [0.39182475418877083], 0.39182475418877083]```
+```[[[[0.9582632173156346], [0.6728321531385041]], [[0.05023917599931649, 0.9551830456872886]]], [[0.9582632173156346], [0.6728321531385041]], [0.9582632173156346], 0.9582632173156346]```
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
