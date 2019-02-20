@@ -17,7 +17,7 @@ This creates a object of basicNeuralNet with 2 nodes in its input layer, 3 nodes
 
 getNodes()
 
-There are no parameters for this method
+There are no parameters for this method.
 
 ### Return
 
@@ -29,5 +29,23 @@ nn = basicNeuralNet([2, 3, 1], 0.1)<br/>
 nn.getNodes()
 
 This returns: [2, 3, 1]
+
+## getLearningRate()
+### Parameters
+
+getLearningRate()
+
+There are no parameters for this method.
+
+### Return
+
+This method returns the objects stored value for the learning rate, a number which dictates the rate of stochastic gradient decent.
+
+### Example
+
+nn = basicNeuralNet([2, 3, 1], 0.1)<br/>
+nn.getLearningRate()
+
+This returns: 0.1
 
 Released 2/15/19 by QPU Misaligned
