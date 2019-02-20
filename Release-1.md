@@ -3,6 +3,7 @@
 ### Parameters
 
 basicNeuralNet(nodes, learningRate)
+
 The constructor passes 2 parameters: an array containing the amount of nodes in each layer, and a number that dictates the learning rate in stochastic gradient decent.
 
 ### Example
@@ -14,6 +15,8 @@ This creates a object of basicNeuralNet with 2 nodes in its input layer, 3 nodes
 ## getNodes()
 ### Parameters
 
+getNodes()
+
 There are no parameters for this method
 
 ### Return
@@ -22,8 +25,7 @@ This method returns the object’s stored value for the array nodes, an array wh
 
 ### Example
 
-nn = basicNeuralNet([2, 3, 1], 0.1)
-
+nn = basicNeuralNet([2, 3, 1], 0.1)<br/>
 nn.getNodes()
 
 This returns: [2, 3, 1]
