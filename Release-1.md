@@ -103,6 +103,29 @@ This could print (output varies based off of the values stored in the object's w
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
+## getWeight()
+### Parameters
+
+```getWeight(location)```
+
+This method passes 1 parameter: an array for the location of the weight in the object's weight array that you would like to return.
+
+### Return
+
+This method returns an array of sub arrays leading up to the final desired weight value in the last index of the output.
+
+### Example
+
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.getWeight([0, 0, 0])
+```
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+```[[[[0.39182475418877083], [0.8211178915872707]], [[0.7272480274500366, 0.6252707144066922]]], [[0.39182475418877083], [0.8211178915872707]], [0.39182475418877083], 0.39182475418877083]```
+
+For details of how the weight array is created, please look at the code in the __init__ method.
+
 More coming later...
 
 Released 2/15/19 by QPU Misaligned
