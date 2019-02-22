@@ -197,6 +197,32 @@ This could print (output varies based off of the values stored in the object's w
 
 For details of how the weight array is created, please look at the code in the __init__ method.
 
+## gradient()
+### Parameters
+
+```gradient(dataSet)```
+
+This method passes 1 parameter: an array containing all of the data for the expected outputs of the network given certain inputs, the format for this dataSet will be shown in the example section of this method's documentation.
+
+### Returns
+
+This method returns an array containing the partial derivatives of the cost function with respect to each weight in the neural network, and when interpreted as a vector is the gradient of the cost function.
+
+### Examples
+
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+trainingData = [[[0, 0], [0]], [[0, 1], [1]], [[1, 0], [1]], [[1, 1], [0]]]
+print(nn.gradient(trainingData))
+```
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+```[0.01184385922670117, 0.014050982599655981, 0.02205347016115411, 0.025770496847599134, 0.026991742174686806, 0.027116087153444823, 0.21690427232101683, 0.21647128534141302, 0.2085931427586729]```
+
+For details of how the weight array is created, please look at the code in the __init__ method.
+
+## optimize()
+
 # Release 1.1
 ## setLearningRate()
 ### Parameters
