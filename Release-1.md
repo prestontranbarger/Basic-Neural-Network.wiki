@@ -136,7 +136,7 @@ For details of how the weight array is created, please look at the code in the _
 
 This method passes 2 parameters: an array containing the weights of connections coming into the node from the previous layer, and an array containing the node outputs from the previous layer.
 
-### Returns
+### Return
 
 This method returns the node output given the weights of the connections from the previous to the given node and the output values of the nodes in the previous layer given a sigmoid activation function.
 
@@ -157,7 +157,7 @@ This prints:<br/>
 
 This method passes 1 parameter: an array containing the values to be input into the input layer.
 
-### Returns
+### Return
 
 This method returns an array containing the output values of the nodes in the output layer for a given array of inputs.
 
@@ -180,11 +180,11 @@ For details of how the weight array is created, please look at the code in the _
 
 This method passes 1 parameter: an array containing all of the data for the expected outputs of the network given certain inputs, the format for this dataSet will be shown in the example section of this method's documentation.
 
-### Returns
+### Return
 
 This method returns the cost for the current neural network given an input dataSet.
 
-### Examples
+### Example
 
 ```
 nn = basicNeuralNet([2, 3, 1], 0.1)
@@ -204,11 +204,11 @@ For details of how the weight array is created, please look at the code in the _
 
 This method passes 1 parameter: an array containing all of the data for the expected outputs of the network given certain inputs, the format for this dataSet will be shown in the example section of this method's documentation.
 
-### Returns
+### Return
 
 This method returns an array containing the partial derivatives of the cost function with respect to each weight in the neural network, and when interpreted as a vector is the gradient of the cost function.
 
-### Examples
+### Example
 
 ```
 nn = basicNeuralNet([2, 3, 1], 0.1)
@@ -222,6 +222,17 @@ This could print (output varies based off of the values stored in the object's w
 For details of how the weight array is created, please look at the code in the __init__ method.
 
 ## optimize()
+### Parameters
+
+to add...
+
+### Return
+
+to add...
+
+### Example
+
+to add...
 
 # Release 1.1
 ## setLearningRate()
@@ -249,7 +260,5 @@ This prints:<br/>
 0.1
 0.01
 ```
-
-More coming later...
 
 Released 2/15/19 by QPU Misaligned
