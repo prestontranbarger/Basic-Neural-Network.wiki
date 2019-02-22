@@ -54,32 +54,6 @@ print(nn.getLearningRate())
 This prints:<br/>
 ```0.1```
 
-## setLearningRate()
-### Parameters
-
-```setLearningRate(learningRate)```
-
-This method passes 1 parameter: a number that dictates the learning rate in stochastic gradient decent.
-
-### Return
-
-This method returns None.
-
-### Example
-
-```
-nn = basicNeuralNet([2, 3, 1], 0.1)
-print(nn.getLearningRate())
-nn.setLearningRate(0.01)
-print(nn.getLearningRate())
-```
-
-This prints:<br/>
-```
-0.1
-0.01
-```
-
 ## getWeights()
 ### Parameters
 
@@ -222,6 +196,33 @@ This could print (output varies based off of the values stored in the object's w
 ```1.1919172429014118```
 
 For details of how the weight array is created, please look at the code in the __init__ method.
+
+# Release 1.1
+## setLearningRate()
+### Parameters
+
+```setLearningRate(learningRate)```
+
+This method passes 1 parameter: a number that dictates the learning rate in stochastic gradient decent.
+
+### Return
+
+This method returns None.
+
+### Example
+
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+print(nn.getLearningRate())
+nn.setLearningRate(0.01)
+print(nn.getLearningRate())
+```
+
+This prints:<br/>
+```
+0.1
+0.01
+```
 
 More coming later...
 
