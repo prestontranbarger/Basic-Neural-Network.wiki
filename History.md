@@ -21,3 +21,9 @@
 - https://github.com/QPU-Misaligned/Basic-Neural-Network/tree/Release-2 is created.
 - https://github.com/QPU-Misaligned/Basic-Neural-Network/releases/tag/R2 is created.
 - https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/Release-2 is created.
+### 3/1/19
+- https://github.com/QPU-Misaligned/Basic-Neural-Network/blob/master/basicNeuralNetworkR2_1.ipynb is created.
+- https://github.com/QPU-Misaligned/Basic-Neural-Network/blob/master/basicNeuralNetworkR2_1.py is created.
+- https://github.com/QPU-Misaligned/Basic-Neural-Network/tree/Release-2.1 is created.
+### 3/3/19
+- https://github.com/QPU-Misaligned/Basic-Neural-Network/releases/tag/R2_1 is created.
