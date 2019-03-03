@@ -9,6 +9,7 @@ This project is a personal project I have created in my free time for fun. It is
 ### Releases
 
 Release 1-1.1: https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/Release-1
+
 Release 2-2.1: https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/Release-2
 
 ### Project History
