@@ -2,6 +2,10 @@
 
 Documentation for each release can be viewed on the right hand side by clicking on the wiki page with the corresponding release number or by clicking each release’s respective link below. The history of pages on the wiki can also be viewed in the wiki page titled “History” or by clicking its link below.
 
+### Purpose
+
+This project is a personal project I have created in my free time for fun. It is intended to be used as a basic introduction into the world of neural networks, and has been designed to make the math and principles behind a neural network as simple to understand as possible.
+
 ### Releases
 
 Release 1: https://github.com/QPU-Misaligned/Basic-Neural-Network/wiki/Release-1
