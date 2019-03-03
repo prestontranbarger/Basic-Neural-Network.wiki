@@ -4,7 +4,7 @@ Documentation for each release can be viewed on the right hand side by clicking 
 
 ### Purpose
 
-This project is a personal project I have created in my free time for fun. It is intended to be used as a basic introduction into the world of neural networks, and has been designed to make the math and principles behind a neural network as simple to understand as possible.
+This project is a personal project I have created in my free time for fun as a challenge for me to create a neural network class that functioned without using any outside code. It is intended to be used as a basic introduction into the world of neural networks, and has been designed to make the math and principles behind a neural network as simple to understand as possible.
 
 ### Releases
 
