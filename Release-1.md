@@ -224,15 +224,24 @@ For details of how the weight array is created, please look at the code in the _
 ## optimize()
 ### Parameters
 
-to add...
+```optimize(dataSet)```
+
+This method passes 1 parameter: an array containing all of the data for the expected outputs of the network given certain inputs, the format for this dataSet will be shown in the example section of this method's documentation.
 
 ### Return
 
-to add...
+This method returns a number that represents the cost of the function given the weights after the optimization (using batch gradient decent) has occurred. 
 
 ### Example
 
-to add...
+```
+nn = basicNeuralNet([2, 3, 1], 0.1)
+trainingData = [[[0, 0], [0]], [[0, 1], [1]], [[1, 0], [1]], [[1, 1], [0]]]
+print(nn.optimize(trainingData))
+```
+
+This could print (output varies based off of the values stored in the object's weight array):<br/>
+```1.3062462972029376```
 
 # Release 1.1
 ## setLearningRate()
